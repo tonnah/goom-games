@@ -1,0 +1,77 @@
+{
+ "format": 1,
+ "launcher": {
+  "version": 1,
+  "url": "https://github.com/tonnah/goom-games/releases/download/launcher-1/GoomGames.zip",
+  "size": 1047754,
+  "sha256": "a16db8183d028ce95ece5101e7931784c874067ae9451573ae6c05fc6e37f0ee"
+ },
+ "games": [
+  {
+   "id": "aeroball",
+   "name": "AEROBALL",
+   "line": "Roll fast, race friends, find the shortcut.",
+   "label": "1",
+   "exe": "Aeroball.exe",
+   "color": "35b6ff",
+   "picture": "pictures/aeroball-269decc4a8.png",
+   "changes": [
+    {
+     "version": 1,
+     "label": "1",
+     "text": "The race on Confluence, your own courses in BUILD, and FRIENDS to play together."
+    }
+   ],
+   "pack": {
+    "version": 1,
+    "url": "https://github.com/tonnah/goom-games/releases/download/aeroball-1/aeroball-1.zip",
+    "size": 40324440,
+    "sha256": "8cad05b8c7ceccb9ea14b97b602af7e926a21ee8b198453a40eef60817b5bb52"
+   }
+  },
+  {
+   "id": "cornerfield",
+   "name": "CORNERFIELD",
+   "line": "A tiny farm in the corner of your desktop.",
+   "label": "1.3",
+   "exe": "cornerfield.exe",
+   "color": "8fce4f",
+   "picture": "pictures/cornerfield-e21512cfb8.png",
+   "changes": [
+    {
+     "version": 1,
+     "label": "1.3",
+     "text": "The car shows the way to what the rocket still needs."
+    }
+   ],
+   "pack": {
+    "version": 1,
+    "url": "https://github.com/tonnah/goom-games/releases/download/cornerfield-1/cornerfield-1.zip",
+    "size": 1447561,
+    "sha256": "8c958168ac9d93705ca10208e95c46be79ba9a633692a808ac26df86fd17b31e"
+   }
+  },
+  {
+   "id": "tonight",
+   "name": "TONIGHT",
+   "line": "A short horror game. Loud scares, flickering light. Headphones.",
+   "label": "1",
+   "exe": "Tonight.exe",
+   "color": "e0524a",
+   "picture": "pictures/tonight-52919549c6.png",
+   "changes": [
+    {
+     "version": 1,
+     "label": "1",
+     "text": "The whole night."
+    }
+   ],
+   "pack": {
+    "version": 1,
+    "url": "https://github.com/tonnah/goom-games/releases/download/tonight-1/tonight-1.zip",
+    "size": 109033479,
+    "sha256": "8bd972b161e0d34a13098da4dc56941b4df0191c9bc8c144fe353c6ba50b3cd6"
+   }
+  }
+ ]
+}
