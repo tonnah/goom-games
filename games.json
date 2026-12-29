@@ -11,11 +11,16 @@
    "id": "aeroball",
    "name": "AEROBALL",
    "line": "Roll fast, race friends, find the shortcut.",
-   "label": "1",
+   "label": "2",
    "exe": "Aeroball.exe",
    "color": "35b6ff",
    "picture": "pictures/aeroball-269decc4a8.png",
    "changes": [
+    {
+     "version": 2,
+     "label": "2",
+     "text": "Cups together: up to six races with points, stars and a leaderboard. Four hard courses: Hairpin, Pinpoint, Redline, Meltdown. To play together, both need this version."
+    },
     {
      "version": 1,
      "label": "1",
@@ -23,10 +28,10 @@
     }
    ],
    "pack": {
-    "version": 1,
-    "url": "https://github.com/tonnah/goom-games/releases/download/aeroball-1/aeroball-1.zip",
-    "size": 40324440,
-    "sha256": "8cad05b8c7ceccb9ea14b97b602af7e926a21ee8b198453a40eef60817b5bb52"
+    "version": 2,
+    "url": "https://github.com/tonnah/goom-games/releases/download/aeroball-2/aeroball-2.zip",
+    "size": 40354274,
+    "sha256": "9ba1c1f50dd4f39512ff5faa824dbf26f0e1493c85ea8670bebac092262fb94f"
    }
   },
   {
