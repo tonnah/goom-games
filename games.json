@@ -121,6 +121,28 @@
     "size": 64592814,
     "sha256": "8b1d3831c72b21e3add24114f37c8c3f248a95ed8d1d81e39bf43baf3263609b"
    }
+  },
+  {
+   "id": "hiraeth",
+   "name": "HIRAETH",
+   "line": "A lost soul, a cave of stones, someone to remember.",
+   "label": "1",
+   "exe": "Hiraeth.exe",
+   "color": "ff77a8",
+   "picture": "pictures/hiraeth-552e36e659.png",
+   "changes": [
+    {
+     "version": 1,
+     "label": "1",
+     "text": "First version. A quarter of an hour, eleven rooms of stones to push, and someone to find."
+    }
+   ],
+   "pack": {
+    "version": 1,
+    "url": "https://github.com/tonnah/goom-games/releases/download/hiraeth-1/hiraeth-1.zip",
+    "size": 54032897,
+    "sha256": "a13bbcf8fd6c46aa2a6bf227585cbb6fc879d7cdf340a23d0cd2dc2ba4651af2"
+   }
   }
  ]
 }
