@@ -124,11 +124,16 @@
    "id": "skamp",
    "name": "SKAMP",
    "line": "An alley cat, a blade, three worn tapes.",
-   "label": "2",
+   "label": "3",
    "exe": "Skamp.exe",
    "color": "ff4a5e",
    "picture": "pictures/skamp-9c454e7185.png",
    "changes": [
+    {
+     "version": 3,
+     "label": "3",
+     "text": "The whole park: raccoon thieves, a skunk with gas, and the ringmaster Baron von Snap. Enemies surround you. Rolls go any way. Play with a friend online over Tailscale: both need this version."
+    },
     {
      "version": 2,
      "label": "2",
@@ -141,10 +146,10 @@
     }
    ],
    "pack": {
-    "version": 2,
-    "url": "https://github.com/tonnah/goom-games/releases/download/skamp-2/skamp-2.zip",
-    "size": 153619021,
-    "sha256": "1b40b5aae6348c9af82e37ce05e8523f94d2a02510266949df875b47d1f97f45"
+    "version": 3,
+    "url": "https://github.com/tonnah/goom-games/releases/download/skamp-3/skamp-3.zip",
+    "size": 205804315,
+    "sha256": "8b5e62b80609a84eef4773fccb871d890ec17844dbdeba755a55557f4fba9a26"
    }
   },
   {
