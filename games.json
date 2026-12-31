@@ -1,21 +1,26 @@
 {
  "format": 1,
  "launcher": {
-  "version": 1,
-  "url": "https://github.com/tonnah/goom-games/releases/download/launcher-1/GoomGames.zip",
-  "size": 1047754,
-  "sha256": "a16db8183d028ce95ece5101e7931784c874067ae9451573ae6c05fc6e37f0ee"
+  "version": 2,
+  "url": "https://github.com/tonnah/goom-games/releases/download/launcher-2/GoomGames.zip",
+  "size": 1049230,
+  "sha256": "01c938a25eccd30cb7ecb3d090dcc88e94c2d8e03ce01aef1eb4a2acc1f6120a"
  },
  "games": [
   {
    "id": "aeroball",
    "name": "AEROBALL",
    "line": "Roll fast, race friends, find the shortcut.",
-   "label": "2",
+   "label": "3",
    "exe": "Aeroball.exe",
    "color": "35b6ff",
    "picture": "pictures/aeroball-269decc4a8.png",
    "changes": [
+    {
+     "version": 3,
+     "label": "3",
+     "text": "Works on laptops with two graphics chips, and on Intel and AMD graphics."
+    },
     {
      "version": 2,
      "label": "2",
@@ -28,21 +33,26 @@
     }
    ],
    "pack": {
-    "version": 2,
-    "url": "https://github.com/tonnah/goom-games/releases/download/aeroball-2/aeroball-2.zip",
-    "size": 40354274,
-    "sha256": "9ba1c1f50dd4f39512ff5faa824dbf26f0e1493c85ea8670bebac092262fb94f"
+    "version": 3,
+    "url": "https://github.com/tonnah/goom-games/releases/download/aeroball-3/aeroball-3.zip",
+    "size": 40356274,
+    "sha256": "b9bba84387740bb11ba65c144adcc07cdf97c4a7f367ff95de6bbb09d36c26a8"
    }
   },
   {
    "id": "cornerfield",
    "name": "CORNERFIELD",
    "line": "A tiny farm in the corner of your desktop.",
-   "label": "1.3",
+   "label": "1.4",
    "exe": "cornerfield.exe",
    "color": "8fce4f",
    "picture": "pictures/cornerfield-e21512cfb8.png",
    "changes": [
+    {
+     "version": 2,
+     "label": "1.4",
+     "text": "Built anew on the newest engine."
+    },
     {
      "version": 1,
      "label": "1.3",
@@ -50,21 +60,26 @@
     }
    ],
    "pack": {
-    "version": 1,
-    "url": "https://github.com/tonnah/goom-games/releases/download/cornerfield-1/cornerfield-1.zip",
-    "size": 1447561,
-    "sha256": "8c958168ac9d93705ca10208e95c46be79ba9a633692a808ac26df86fd17b31e"
+    "version": 2,
+    "url": "https://github.com/tonnah/goom-games/releases/download/cornerfield-2/cornerfield-2.zip",
+    "size": 1550621,
+    "sha256": "d47f6e1ee43cb1e70ee204361e3c6352eddff06fdd4750b760a83a873b408bdf"
    }
   },
   {
    "id": "tonight",
    "name": "TONIGHT",
    "line": "A short horror game. Loud scares, flickering light. Headphones.",
-   "label": "1",
+   "label": "2",
    "exe": "Tonight.exe",
    "color": "e0524a",
    "picture": "pictures/tonight-52919549c6.png",
    "changes": [
+    {
+     "version": 2,
+     "label": "2",
+     "text": "Works on laptops with two graphics chips, and on Intel and AMD graphics."
+    },
     {
      "version": 1,
      "label": "1",
@@ -72,21 +87,26 @@
     }
    ],
    "pack": {
-    "version": 1,
-    "url": "https://github.com/tonnah/goom-games/releases/download/tonight-1/tonight-1.zip",
-    "size": 109033479,
-    "sha256": "8bd972b161e0d34a13098da4dc56941b4df0191c9bc8c144fe353c6ba50b3cd6"
+    "version": 2,
+    "url": "https://github.com/tonnah/goom-games/releases/download/tonight-2/tonight-2.zip",
+    "size": 109048080,
+    "sha256": "4f92512511959cfa1e8f221d3b7f5bd617fdb8d3ba7fda519cbd6b92bac2fec8"
    }
   },
   {
    "id": "wordatro",
    "name": "WORDATRO",
    "line": "Spell big. Multiply bigger.",
-   "label": "1",
+   "label": "2",
    "exe": "Wordatro.exe",
    "color": "b58cff",
    "picture": "pictures/wordatro-2eb50c966e.png",
    "changes": [
+    {
+     "version": 2,
+     "label": "2",
+     "text": "Picks the fast graphics chip on laptops that have two."
+    },
     {
      "version": 1,
      "label": "1",
@@ -94,21 +114,26 @@
     }
    ],
    "pack": {
-    "version": 1,
-    "url": "https://github.com/tonnah/goom-games/releases/download/wordatro-1/wordatro-1.zip",
-    "size": 1578983,
-    "sha256": "edaf1550f18a2ac5b7830ab364c9e49d254975fe644f194c6de780ce2fd0c715"
+    "version": 2,
+    "url": "https://github.com/tonnah/goom-games/releases/download/wordatro-2/wordatro-2.zip",
+    "size": 1580345,
+    "sha256": "50c3175de36e492595221578d4446e3823152fd377c5a834e599aafd1e4fce13"
    }
   },
   {
    "id": "skamp",
    "name": "SKAMP",
    "line": "An alley cat, a blade, three worn tapes.",
-   "label": "1",
+   "label": "2",
    "exe": "Skamp.exe",
    "color": "ff4a5e",
    "picture": "pictures/skamp-9c454e7185.png",
    "changes": [
+    {
+     "version": 2,
+     "label": "2",
+     "text": "Two cats on one PC: press TAB when choosing. Scarlett and her slingshot, powers, three bosses, a skatepark, and the first look at the park. Works on laptops with two graphics chips, and on Intel and AMD graphics."
+    },
     {
      "version": 1,
      "label": "1",
@@ -116,21 +141,26 @@
     }
    ],
    "pack": {
-    "version": 1,
-    "url": "https://github.com/tonnah/goom-games/releases/download/skamp-1/skamp-1.zip",
-    "size": 64592814,
-    "sha256": "8b1d3831c72b21e3add24114f37c8c3f248a95ed8d1d81e39bf43baf3263609b"
+    "version": 2,
+    "url": "https://github.com/tonnah/goom-games/releases/download/skamp-2/skamp-2.zip",
+    "size": 153619021,
+    "sha256": "1b40b5aae6348c9af82e37ce05e8523f94d2a02510266949df875b47d1f97f45"
    }
   },
   {
    "id": "hiraeth",
    "name": "HIRAETH",
    "line": "A lost soul, a cave of stones, someone to remember.",
-   "label": "1",
+   "label": "2",
    "exe": "Hiraeth.exe",
    "color": "ff77a8",
    "picture": "pictures/hiraeth-552e36e659.png",
    "changes": [
+    {
+     "version": 2,
+     "label": "2",
+     "text": "Picks the fast graphics chip on laptops that have two."
+    },
     {
      "version": 1,
      "label": "1",
@@ -138,10 +168,10 @@
     }
    ],
    "pack": {
-    "version": 1,
-    "url": "https://github.com/tonnah/goom-games/releases/download/hiraeth-1/hiraeth-1.zip",
-    "size": 54032897,
-    "sha256": "a13bbcf8fd6c46aa2a6bf227585cbb6fc879d7cdf340a23d0cd2dc2ba4651af2"
+    "version": 2,
+    "url": "https://github.com/tonnah/goom-games/releases/download/hiraeth-2/hiraeth-2.zip",
+    "size": 54032915,
+    "sha256": "56f0ac9e8b508838d0ac0bc9cf957521a8be713548d7b07067eef4d759d471df"
    }
   }
  ]
