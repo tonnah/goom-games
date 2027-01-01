@@ -124,11 +124,16 @@
    "id": "skamp",
    "name": "SKAMP",
    "line": "An alley cat, a blade, three worn tapes.",
-   "label": "3",
+   "label": "4",
    "exe": "Skamp.exe",
    "color": "ff4a5e",
    "picture": "pictures/skamp-9c454e7185.png",
    "changes": [
+    {
+     "version": 4,
+     "label": "4",
+     "text": "The blade is back to how it was at first: press E as often as you like. And there is a cassette without a label: a western, a cooking show, a game show, and whoever is making them. Enemies and bosses got polish too. Playing with a friend online: both need this version."
+    },
     {
      "version": 3,
      "label": "3",
@@ -146,10 +151,10 @@
     }
    ],
    "pack": {
-    "version": 3,
-    "url": "https://github.com/tonnah/goom-games/releases/download/skamp-3/skamp-3.zip",
-    "size": 205804315,
-    "sha256": "8b5e62b80609a84eef4773fccb871d890ec17844dbdeba755a55557f4fba9a26"
+    "version": 4,
+    "url": "https://github.com/tonnah/goom-games/releases/download/skamp-4/skamp-4.zip",
+    "size": 334641791,
+    "sha256": "1c1aa78f5e5951fb5c2e7f019c456632373bfc9bebf5b212952ce9ce2abd1aac"
    }
   },
   {
